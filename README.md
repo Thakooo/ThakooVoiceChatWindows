@@ -29,7 +29,7 @@ The key is stored encrypted for your Windows account. Messages read aloud are th
 
 ## Requirements
 
-Windows 10 or 11 (64-bit), a microphone, about 2 GB of disk space. Runs on the processor: no graphics card needed.
+Windows 10 or 11 (64-bit), a microphone, about 1.5 GB of disk space. Runs on the processor: no graphics card needed.
 
 ## Uninstall
 
