@@ -2,7 +2,7 @@
 
 Companion app for the **Thakoo Voice Chat** World of Warcraft addon: voice dictation in chat, and /say and /yell read aloud with a voice for each race and sex.
 
-Everything runs on your own computer: no account, no internet connection, nothing is sent anywhere.
+Everything runs on your own computer: no account, no internet connection, nothing is sent anywhere (unless you turn on the optional ElevenLabs voices, see below).
 
 ## Download
 
@@ -17,6 +17,15 @@ Ignore the two "Source code" files: GitHub adds them automatically, they don't c
 3. A message confirms the installation: the app adds itself to the Start menu and to Windows startup. It stays hidden until World of Warcraft runs, then its icon shows up near the clock.
 4. Install the **Thakoo Voice Chat** addon from CurseForge and type `/tvc` in game.
 5. Play in windowed or windowed fullscreen mode.
+
+## Optional: ElevenLabs voices
+
+For more natural voices, you can use your own ElevenLabs account. ElevenLabs charges per character read and bills you directly; their free plan lets you try it.
+
+1. Create an API key on ElevenLabs with the Text to Speech, Voices (read) and User (read) permissions.
+2. Right-click the app's icon near the clock, choose **ElevenLabs voices...**, paste the key, tick **Read /say and /yell with ElevenLabs**, and pick a voice per race if you like.
+
+The key is stored encrypted for your Windows account. Messages read aloud are then sent to ElevenLabs over the internet. Without internet or credits, the local voices take over.
 
 ## Requirements
 
