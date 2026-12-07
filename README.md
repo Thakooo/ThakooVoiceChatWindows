@@ -6,7 +6,9 @@ Everything runs on your own computer: no account, no internet connection, nothin
 
 ## Download
 
-Get **ThakooVoiceChat-3.0.0 Windows.zip** from the [latest release](https://github.com/Thakooo/ThakooVoiceChatWindows/releases/latest).
+On the [latest release](https://github.com/Thakooo/ThakooVoiceChatWindows/releases/latest) page, under **Assets**, download **ThakooVoiceChat-App-for-Windows-3.0.0.zip**.
+
+Ignore the two "Source code" files: GitHub adds them automatically, they don't contain the app.
 
 ## Install
 
